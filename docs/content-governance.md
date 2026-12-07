@@ -9,7 +9,7 @@ Use these exact names, this exact order, everywhere:
 1. **Health & Wellness Tourism** — medical travel facilitation, preventive health, wellness retreats, longevity, men's health, mental wellbeing
 2. **Education & Experiential Learning Tourism** — study tours, university visits, professional/corporate learning journeys, skills immersion, educational exchanges
 3. **Property & Lifestyle Tourism** — property discovery, MM2H, investment familiarisation, retirement lifestyle, relocation journeys, luxury lifestyle
-4. **Nature, Eco & Adventure Tourism** — national parks, marine tourism, hiking, conservation, community tourism, sustainable travel
+4. **Nature & Adventure Tourism** — national parks, marine tourism, hiking, conservation, community tourism, sustainable travel
 5. **Culture & Heritage Tourism** — culinary, heritage, arts, festivals, indigenous experiences, local living, creative workshops
 
 **Do not use any other pillar naming found elsewhere** — an earlier internal governance reference has a stale 4-name version of this list with different naming ("Eco Tourism," "Property & Lifestyle Discovery," "Group Travel" listed as a pillar). This document supersedes it.

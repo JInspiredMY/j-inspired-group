@@ -127,7 +127,7 @@ The website should:
 1. **Health & Wellness Tourism** — incl. medical travel facilitation, preventive health, wellness retreats, longevity, men's health, mental wellbeing
 2. **Education & Experiential Learning Tourism** — incl. study tours, university visits, professional/corporate learning journeys, skills immersion, educational exchanges
 3. **Property & Lifestyle Tourism** — incl. property discovery, MM2H, investment familiarisation, retirement lifestyle, relocation journeys, luxury lifestyle
-4. **Nature, Eco & Adventure Tourism** — incl. national parks, marine tourism, hiking, conservation, community tourism, sustainable travel
+4. **Nature & Adventure Tourism** — incl. national parks, marine tourism, hiking, conservation, community tourism, sustainable travel
 5. **Culture & Heritage Tourism** — incl. culinary, heritage, arts, festivals, indigenous experiences, local living, creative workshops
 
 **Confirmed NOT pillars — do not reintroduce as top-level categories:**

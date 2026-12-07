@@ -31,7 +31,7 @@ Use these exact names and this exact order everywhere (nav, Ecosystem Model page
 1. Health & Wellness Tourism
 2. Education & Experiential Learning Tourism
 3. Property & Lifestyle Tourism
-4. Nature, Eco & Adventure Tourism
+4. Nature & Adventure Tourism
 5. Culture & Heritage Tourism
 
 **"Curated Experiences" is not a pillar.** It is a cross-cutting methodology/tag that applies across all 5 pillars. It gets one sentence on the Ecosystem Model page, not a 6th card, not its own route, not its own nav item.
