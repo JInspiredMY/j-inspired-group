@@ -26,6 +26,8 @@
 
 ## 1. Executive Summary
 
+> **Amendment (7 Dec 2026), timing only:** the domain consolidation described in this brief is the target state, not the current one. For the 1 Jan 2027 Phase 1 launch, journeyinspired.travel (repo `JInspired-Website`) stays a separate live customer-facing site. Consolidation into `.group`, with the `/travel` and `/journey-curated` redirects, is planned for Q1 2027. The target architecture in this brief is unchanged.
+
 `journeyinspired.group` is now the single consolidated domain for the Journey Inspired ecosystem. What was previously three domains — `.group` (institutional), `.travel` (commerce), `journeycurated.com` (media/SEO) — is now one, with `.travel` and `journeycurated.com` redirecting in as paths (`/travel`, `/journey-curated`) rather than operating as separate live sites.
 
 This version also reconciles the brief against JI-PMO-001 v1.8, the company's internal delivery roadmap, which is now the authority on what actually gets built and when. Phase 1 ("Revenue Engine," releases R1–R4) is **committed**, targeting **15 October 2026**, and is materially larger than a documentation update: it requires a real database, authentication and role-based access control, a Destination Registry, an admin surface, a product catalogue, a booking pipeline, and invoicing — none of which existed in this repository before this version.

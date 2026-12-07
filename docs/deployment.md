@@ -2,6 +2,8 @@
 
 This file describes the recommended steps to deploy `journeyinspired.group` to Vercel and point the DNS via Cloudflare. Do not commit secrets; set them in the Vercel dashboard as protected environment variables.
 
+> **Current state (checked 7 Dec 2026):** DNS for `journeyinspired.group` is hosted at **GoDaddy** (nameservers `ns47.domaincontrol.com` / `ns48.domaincontrol.com`), not Cloudflare, and the domain is **not yet pointed at Vercel**. The Cloudflare steps below take effect only if the domain's nameservers are first delegated to Cloudflare. Otherwise, create the equivalent records in GoDaddy DNS, using the values Vercel shows under Project → Settings → Domains. Which DNS provider to use is an open decision for the Q1 2027 consolidation.
+
 Required environment variables (set in Vercel Project → Settings → Environment Variables):
 
 - `RESEND_API_KEY` — Resend API key (server-side secret).
