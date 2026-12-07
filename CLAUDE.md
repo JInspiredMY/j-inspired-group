@@ -1,6 +1,8 @@
 # CLAUDE.md — journeyinspired.group
 
-Corporate site **and** Phase 1 revenue platform for Journey Inspired. This is the single consolidated domain: journeyinspired.travel → `/travel`, journeycurated.com → `/journey-curated`. `main` is production.
+Corporate site and future consolidated platform for Journey Inspired. `main` is production.
+
+**Domain status (decided 7 Dec 2026):** journeyinspired.travel (repo `JInspiredMY/JInspired-Website`) stays the live customer-facing site for the 1 Jan 2027 launch. Consolidation into this repo (`.travel` → `/travel`, journeycurated.com → `/journey-curated`) is planned for **Q1 2027**. The journeyinspired.group domain is not yet pointed at Vercel; this site is only at `j-inspired-group.vercel.app`.
 
 ## Read before building
 
@@ -34,7 +36,7 @@ npm run db:generate  # create a Drizzle migration from db/schema.ts
 
 ## Architecture — what is true in code today
 
-- **Stack:** Next.js 16 App Router, React 19, TypeScript strict, Tailwind v4 (CSS-first; no theme values in `tailwind.config.js`), shadcn/ui `base-nova` on `@base-ui/react` (not Radix), `lucide-react`. Alias `@/*` → repo root. Vercel hosting, Cloudflare DNS.
+- **Stack:** Next.js 16 App Router, React 19, TypeScript strict, Tailwind v4 (CSS-first; no theme values in `tailwind.config.js`), shadcn/ui `base-nova` on `@base-ui/react` (not Radix), `lucide-react`. Alias `@/*` → repo root. Vercel hosting. DNS for journeyinspired.group is at GoDaddy (not Cloudflare, as older docs say).
 - **Pages:** hardcoded JSX in `app/<route>/page.tsx`. Real slugs are `/ecosystem-model` and `/partnerships` (docs say `/ecosystem` — code wins). Nav is inline in `app/layout.tsx`; `components/Nav.tsx` and `Footer.tsx` exist but are not wired in.
 - **Content:** `content/*.mdx` exists but there is **no MDX pipeline** — pages do not read it. Wiring MDX is an architectural change: flag it first.
 - **Forms:** `components/EnquiryForm.tsx` → `POST /api/enquiry` → Resend → email to `RESEND_TO_EMAIL`. Nothing is stored.
@@ -55,3 +57,4 @@ npm run db:generate  # create a Drizzle migration from db/schema.ts
 - **Stale docs.** Anything predating v1.4 may describe three domains, Next.js 14 or "no Clerk, no Supabase". Trust the code and v1.4.
 - **`agentRules: false` in `next.config.js`** stops `next dev` rewriting this file. Keep it.
 - **Never edit an applied migration.** Generate a new one.
+- **Don't build customer-facing travel pages here before Q1 2027.** Launch fixes go to `JInspired-Website`.
