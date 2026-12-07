@@ -6,7 +6,7 @@ Corporate site and future consolidated platform for Journey Inspired. `main` is 
 
 ## Read before building
 
-- **Scope authority:** `docs/journeyinspired-group_design-brief_v1.4.md`. It wins over every other doc in this repo, over training data and over prior chats.
+- **Scope authority:** `docs/journeyinspired-group_design-brief_v1.4.md`. It wins over every other doc in this repo, over training data and over prior chats — **except on domain timing:** v1.4 describes the consolidation as already done, but the Domain status above (7 Dec 2026) supersedes it. Until Q1 2027, `.travel` is a separate live site and no redirects exist.
 - **Delivery scope and dates:** JI-PMO-001 **v2.0** (canonical copy on Google Drive). Repo docs cite v1.8 — treat as stale.
 - **Hard constraints with full rationale:** `.github/copilot-instructions.md` — applies to Claude, not just Copilot.
 - **Page specs:** `docs/information-architecture.md`. **Copy rules:** `docs/content-governance.md`. Both still partly describe the old 3-domain model; v1.4 wins.
