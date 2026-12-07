@@ -28,7 +28,7 @@ Institutional only. No individual travelers, no consumer-facing patterns (no pri
 1. Health & Wellness Tourism
 2. Education & Experiential Learning Tourism
 3. Property & Lifestyle Tourism
-4. Nature, Eco & Adventure Tourism
+4. Nature & Adventure Tourism
 5. Culture & Heritage Tourism
 
 "Curated Experiences" = cross-cutting methodology/tag, not a 6th pillar, not a page. "Corporate Travel Experiences" and "Group Travel" = product delivery formats, not pillars — do not surface as top-level nav or pillar cards.

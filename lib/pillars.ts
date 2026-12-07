@@ -15,7 +15,7 @@ export const PILLARS = [
             'Property discovery, MM2H, investment familiarisation, retirement lifestyle, relocation journeys, luxury lifestyle',
     },
     {
-        title: 'Nature, Eco & Adventure Tourism',
+        title: 'Nature & Adventure Tourism',
         description:
             'National parks, marine tourism, hiking, conservation, community tourism, sustainable travel',
     },

@@ -50,7 +50,9 @@ Institutional audience remains the primary scope of the 8 existing pages (unchan
 
 ### 3.2 Core business pillars — unchanged from v1.3
 
-Carried forward verbatim: 5 pillars (Health & Wellness Tourism; Education & Experiential Learning Tourism; Property & Lifestyle Tourism; Nature, Eco & Adventure Tourism; Culture & Heritage Tourism), Curated Experiences as a cross-cutting tag not a pillar, Corporate Travel Experiences/Group Travel as product delivery formats not pillars. Not reopened by this version. A separate, still-undecided strategic review proposing taxonomy changes exists and remains unresolved — do not build against it.
+Carried forward verbatim: 5 pillars (Health & Wellness Tourism; Education & Experiential Learning Tourism; Property & Lifestyle Tourism; Nature & Adventure Tourism; Culture & Heritage Tourism), Curated Experiences as a cross-cutting tag not a pillar, Corporate Travel Experiences/Group Travel as product delivery formats not pillars. Not reopened by this version. A separate, still-undecided strategic review proposing taxonomy changes exists and remains unresolved — do not build against it.
+
+> **Amendment (7 Dec 2026):** Pillar 4 was renamed from "Nature, Eco & Adventure Tourism" to "Nature & Adventure Tourism" on 22 Nov 2026 under founder decision JI-TAX-P4-REV-001. This is a name change only — pillar count, order, scope and the rest of the taxonomy are unchanged. The old name is deprecated everywhere.
 
 ### 3.3 Brand promise vs. platform positioning — unchanged from v1.3
 
@@ -151,7 +153,7 @@ This is the company's internal canonical roadmap, reproduced here so this brief 
 | 5 — Community & SaaS | R17–R20 | Community profiles/groups/events, **AI Concierge productised as licensable SaaS (R18)**, regional (SEA) expansion, enterprise/IP governance | Future | Every release gated on proven external willingness-to-pay — no SaaS build precedes internal validation |
 
 **Other governance facts from JI-PMO-001 relevant to this brief:**
-- Sub-brand "Seeker" persona names (resolved 24 Aug 2026, closed pending clearance): The Learning Seeker (Education & Experiential Learning), The Lifestyle Seeker (Property & Lifestyle), The Adventure Seeker (Nature, Eco & Adventure), The Culture Seeker (Culture & Heritage). **MyIPO trademark clearance is not yet confirmed** — do not use these names in customer-facing copy or as public route segments.
+- Sub-brand "Seeker" persona names (resolved 24 Aug 2026, closed pending clearance): The Learning Seeker (Education & Experiential Learning), The Lifestyle Seeker (Property & Lifestyle), The Adventure Seeker (Nature & Adventure), The Culture Seeker (Culture & Heritage). **MyIPO trademark clearance is not yet confirmed** — do not use these names in customer-facing copy or as public route segments.
 - Health & Wellness Tourism is described as the anchor pillar across all five phases, with Education, Property, Nature and Culture as the four supporting sub-verticals. This is a hierarchy/emphasis overlay on the existing 5-pillar taxonomy (§3.2), not a rename or restructure of it.
 - Daryl's own pasted "north-star" sitemap (Explore, per-pillar sub-pages, Plan Your Journey, Impact/ESG, Insights, etc.) maps loosely into Phases 3–5 territory above but is not itself part of JI-PMO-001 — it is recorded here as directional future context, not scheduled work.
 
